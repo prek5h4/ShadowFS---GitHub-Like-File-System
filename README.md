@@ -22,12 +22,19 @@ This project is a C++ implementation of a version control system that allows you
 
 ## File Structure 
 ├── assign1.cpp          # Main program entry point
+
 ├── FileSystem.h/.cpp    # Core file system implementation
+
 ├── HashMap.h/.cpp       # Custom hash table implementation  
+
 ├── Heap.h/.cpp          # Custom heap implementation for sorting
+
 ├── File.h               # File structure definition
+
 ├── TreeNode.h           # Version tree node structure
+
 ├── build.sh             # Build script
+
 └── README.md            # This documentation
 
 ## Building the Project
@@ -145,3 +152,4 @@ For runtime issues:
 1. Use `HELP` command to see available commands
 2. Check file names for typos
 3. Ensure files are created before performing operations on them
+
